@@ -13,7 +13,7 @@ The Turbo Lamp project was initiated on November 21, 2023. It is a dynamic proje
   The Turbo Lamp project was officially started. The team gathered to brainstorm ideas and define the project's goals and features.
 
 - **GitHub Repository Opened:**
-  The project source code was made open source and is now available on [Github](https://github.com/GitWhisperer). Contributors and collaborators are welcomed to join and improve the Turbo Lamp project.
+  The project source code was made open source and is now available on [Github](https://github.com/GitWhisperer/turbo-lamp). Contributors and collaborators are welcomed to join and improve the Turbo Lamp project.
 
 - **Login Page Development:**
   Within a few hours of project initiation, a basic login page was implemented. This login page serves as an entry point for users.
