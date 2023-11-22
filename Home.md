@@ -27,7 +27,7 @@ The Turbo Lamp project was initiated on November 21, 2023. It is a dynamic proje
 
 The Turbo Lamp project is hosted on GitHub [here](https://github.com/GitWhisperer/turbo-lamp). Contributions are encouraged, and the project is open for further modifications.
 
-Feel free to [contribute](https://github.com/GitWhisperer/turbo-social) to the project and help make Turbo Social an excellent platform for engineers!
+Feel free to [contribute](https://github.com/GitWhisperer/turbo-lamp) to the project and help make Turbo lamp an excellent platform for engineers!
 
 
 
